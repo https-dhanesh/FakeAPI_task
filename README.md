@@ -3,9 +3,14 @@
 This project is a full-stack mock e-commerce shopping cart application built for the Vibe Commerce screening process. It demonstrates a complete, persistent shopping flow from product-browsing to a mock checkout, with a focus on integrating a React frontend with a Node.js and MongoDB backend.
 
 ## 📸 Screenshots
+Products Page : 
 ![Product Listing Page 1](./screenshots/product-page1.png)
 ![Product Listing Page 2](./screenshots/product-page2.png)
+
+Cart Panel : 
 ![Cart Panel with Items](./screenshots/cart-panel.png)
+
+Checkout Receipt 
 ![Checkout Receipt Modal](./screenshots/checkout-receipt.png)
 
 ## ✨ Features
