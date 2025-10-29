@@ -40,6 +40,12 @@ Checkout Receipt
 * Mongoose (for Object Data Modeling)
 * Dotenv (for environment variables)
 
+## 🎬 Demo Video
+
+Here is a 90-second demo of the live application, proving the persistent cart and checkout flow:
+
+[**Watch the Full Demo Here**](https://www.loom.com/share/b6da826219a04cb49c5135f8bca64f29)
+
 ## 🚀 Setup and Running
 
 This project is divided into two parts: a `/backend` server and a `/frontend` client.
